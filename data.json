@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Sara",
+        "age": "20",
+        "city": "Delhi"
+    },
+    {
+        "name": "John",
+        "age": "22",
+        "city": "Mumbai"
+    },
+    {
+        "name": "Alice",
+        "age": "21",
+        "city": "Bangalore"
+    },
+    {
+        "name": "Bob",
+        "age": "23",
+        "city": "Chennai"
+    }
+]
